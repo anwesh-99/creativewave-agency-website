@@ -23,7 +23,7 @@ You can also open `index.html` directly, but a local server is recommended.
 ## Technologies
 - HTML5
 - CSS3 (custom responsive layout; no build step)
-- Vanilla JavaScript
+- JavaScript
 - jQuery 3.7.1 (loaded from the official jQuery CDN)
 - Google Fonts
 
@@ -41,12 +41,3 @@ git branch -M main
 git remote add origin YOUR_GITHUB_REPOSITORY_URL
 git push -u origin main
 ```
-
-## Interview preparation
-Be ready to explain:
-1. How the responsive navigation works.
-2. How `data-category` attributes drive portfolio filtering.
-3. How the estimator combines base price, page count and add-ons.
-4. How the pricing toggle updates `data-once` and `data-monthly` values.
-5. How jQuery handles form submission, validation and feedback.
-6. Why localStorage is used for the theme preference.
